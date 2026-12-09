@@ -99,7 +99,7 @@ Each transaction's 10 selected features are fed in as a length-10 sequence with 
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/btc-ddos-detector.git
+git clone https://github.com/Sandychamp/btc-ddos-detector.git
 cd btc-ddos-detector
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
